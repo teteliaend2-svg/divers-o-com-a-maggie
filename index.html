@@ -1,0 +1,1630 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diversão com a Maggie – Brinquedos em Guararapes e Região</title>
+  <meta name="description" content="Diversão com a Maggie: brinquedos educativos, importados e acessíveis em Guararapes - SP. Mais de 5 anos de experiência e 3.000+ avaliações positivas. Atendemos toda a região de Araçatuba." />
+  <meta name="keywords" content="brinquedos Guararapes, loja de brinquedos Araçatuba, brinquedos educativos, brinquedos importados, Maggie brinquedos, brinquedos Guararapes SP" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Diversão com a Maggie – Brinquedos em Guararapes" />
+  <meta property="og:description" content="Brinquedos educativos, importados e acessíveis. Diversão é aqui, com a Maggie!" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --orange: #FF6B1A;
+      --orange-dark: #E85200;
+      --orange-light: #FFE8D6;
+      --yellow: #FFD60A;
+      --yellow-light: #FFF9C4;
+      --red: #E63946;
+      --red-dark: #C1121F;
+      --white: #FFFFFF;
+      --cream: #FFF8F0;
+      --brown: #7B3F00;
+      --brown-light: #A0522D;
+      --text-dark: #1A1A2E;
+      --text-mid: #444;
+      --text-light: #777;
+      --shadow: 0 8px 32px rgba(255,107,26,0.15);
+      --shadow-card: 0 4px 20px rgba(0,0,0,0.10);
+      --radius: 20px;
+      --radius-sm: 12px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Nunito', sans-serif;
+      background: var(--cream);
+      color: var(--text-dark);
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    h1, h2, h3, h4 { font-family: 'Fredoka One', cursive; line-height: 1.2; }
+
+    /* ─── NAVBAR ─── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      background: rgba(255,248,240,0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 3px solid var(--orange);
+      padding: 0 5%;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 70px;
+      box-shadow: 0 2px 20px rgba(255,107,26,0.12);
+    }
+
+    .nav-logo {
+      display: flex; align-items: center; gap: 10px;
+      text-decoration: none;
+    }
+    .nav-logo-icon {
+      width: 44px; height: 44px;
+    }
+    .nav-logo-text {
+      font-family: 'Fredoka One', cursive;
+      font-size: 1.25rem;
+      color: var(--orange);
+      line-height: 1.1;
+    }
+    .nav-logo-text span { color: var(--brown); font-size: 0.75rem; display: block; font-family: 'Nunito', sans-serif; font-weight: 700; }
+
+    .nav-links {
+      display: flex; gap: 28px; list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--text-dark);
+      position: relative;
+      transition: color 0.2s;
+    }
+    .nav-links a::after {
+      content: ''; position: absolute; bottom: -4px; left: 0; right: 0;
+      height: 3px; background: var(--orange); border-radius: 2px;
+      transform: scaleX(0); transition: transform 0.2s;
+    }
+    .nav-links a:hover { color: var(--orange); }
+    .nav-links a:hover::after { transform: scaleX(1); }
+
+    .nav-cta {
+      background: var(--red); color: var(--white);
+      padding: 8px 20px; border-radius: 50px;
+      font-weight: 800; font-size: 0.85rem;
+      text-decoration: none; transition: background 0.2s, transform 0.2s;
+      white-space: nowrap;
+    }
+    .nav-cta:hover { background: var(--red-dark); transform: scale(1.05); }
+
+    .hamburger {
+      display: none; flex-direction: column; gap: 5px; cursor: pointer;
+      background: none; border: none; padding: 4px;
+    }
+    .hamburger span { display: block; width: 26px; height: 3px; background: var(--orange); border-radius: 2px; transition: 0.3s; }
+
+    .mobile-menu {
+      display: none; position: fixed; top: 70px; left: 0; right: 0;
+      background: var(--white); z-index: 999;
+      padding: 20px; border-bottom: 3px solid var(--orange);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+      flex-direction: column; gap: 16px;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      text-decoration: none; font-weight: 700; font-size: 1rem;
+      color: var(--text-dark); padding: 10px 0;
+      border-bottom: 1px solid var(--orange-light);
+      transition: color 0.2s;
+    }
+    .mobile-menu a:hover { color: var(--orange); }
+
+    /* ─── HERO ─── */
+    #hero {
+      min-height: 100vh;
+      background: linear-gradient(135deg, var(--orange) 0%, #FF8C42 50%, var(--yellow) 100%);
+      display: flex; align-items: center;
+      padding-top: 70px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-bg-shapes {
+      position: absolute; inset: 0; pointer-events: none;
+    }
+    .hero-circle {
+      position: absolute; border-radius: 50%; opacity: 0.15;
+      animation: float 6s ease-in-out infinite;
+    }
+    .hero-circle:nth-child(1) { width: 300px; height: 300px; background: var(--white); top: -100px; right: -80px; animation-delay: 0s; }
+    .hero-circle:nth-child(2) { width: 200px; height: 200px; background: var(--yellow); bottom: 60px; left: -60px; animation-delay: 2s; }
+    .hero-circle:nth-child(3) { width: 150px; height: 150px; background: var(--red); top: 30%; left: 20%; animation-delay: 4s; }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-20px) rotate(10deg); }
+    }
+
+    .hero-content {
+      max-width: 1200px; margin: 0 auto; padding: 40px 5%;
+      display: grid; grid-template-columns: 1fr 1fr;
+      align-items: center; gap: 40px; width: 100%;
+    }
+
+    .hero-text { color: var(--white); }
+
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,0.25); backdrop-filter: blur(8px);
+      border: 2px solid rgba(255,255,255,0.5);
+      color: var(--white); padding: 6px 16px; border-radius: 50px;
+      font-weight: 800; font-size: 0.85rem; margin-bottom: 20px;
+    }
+
+    .hero-title {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      color: var(--white);
+      text-shadow: 3px 3px 0px rgba(0,0,0,0.15);
+      margin-bottom: 8px;
+    }
+    .hero-title span { color: var(--yellow); }
+
+    .hero-slogan {
+      font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+      font-weight: 800;
+      color: var(--yellow);
+      margin-bottom: 20px;
+      font-style: italic;
+    }
+
+    .hero-desc {
+      font-size: 1.05rem; font-weight: 600;
+      color: rgba(255,255,255,0.92);
+      margin-bottom: 32px; max-width: 460px;
+    }
+
+    .hero-stats {
+      display: flex; gap: 24px; margin-bottom: 36px; flex-wrap: wrap;
+    }
+    .hero-stat {
+      background: rgba(255,255,255,0.2); backdrop-filter: blur(8px);
+      border: 2px solid rgba(255,255,255,0.4);
+      border-radius: var(--radius-sm); padding: 12px 20px;
+      text-align: center;
+    }
+    .hero-stat-num {
+      font-family: 'Fredoka One', cursive;
+      font-size: 1.6rem; color: var(--yellow);
+    }
+    .hero-stat-label { font-size: 0.75rem; font-weight: 700; color: rgba(255,255,255,0.85); }
+
+    .hero-buttons { display: flex; flex-wrap: wrap; gap: 14px; }
+
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--white); color: var(--orange-dark);
+      padding: 14px 28px; border-radius: 50px;
+      font-weight: 800; font-size: 1rem; text-decoration: none;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(0,0,0,0.25); }
+
+    .btn-secondary {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: transparent; color: var(--white);
+      border: 3px solid rgba(255,255,255,0.7);
+      padding: 12px 28px; border-radius: 50px;
+      font-weight: 800; font-size: 1rem; text-decoration: none;
+      transition: background 0.2s, border-color 0.2s, transform 0.2s;
+    }
+    .btn-secondary:hover { background: rgba(255,255,255,0.2); border-color: var(--white); transform: translateY(-3px); }
+
+    .hero-mascot-wrapper {
+      display: flex; justify-content: center; align-items: center;
+      position: relative;
+    }
+
+    .mascot-glow {
+      position: absolute;
+      width: 320px; height: 320px;
+      background: radial-gradient(circle, rgba(255,255,255,0.3) 0%, transparent 70%);
+      border-radius: 50%;
+      animation: pulse-glow 3s ease-in-out infinite;
+    }
+    @keyframes pulse-glow {
+      0%, 100% { transform: scale(1); opacity: 0.7; }
+      50% { transform: scale(1.1); opacity: 1; }
+    }
+
+    .hero-mascot-svg {
+      width: clamp(260px, 40vw, 380px);
+      position: relative; z-index: 2;
+      animation: mascot-bounce 4s ease-in-out infinite;
+      filter: drop-shadow(0 20px 40px rgba(0,0,0,0.25));
+    }
+    @keyframes mascot-bounce {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-14px); }
+    }
+
+    .speech-bubble {
+      position: absolute; top: 0; right: -10px;
+      background: var(--white); border-radius: 18px 18px 18px 4px;
+      padding: 10px 16px; font-weight: 800; font-size: 0.85rem;
+      color: var(--orange-dark); box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+      white-space: nowrap; z-index: 3;
+      animation: bubble-appear 0.5s ease-out 1s both;
+    }
+    @keyframes bubble-appear {
+      from { opacity: 0; transform: scale(0.8); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    .hero-wave {
+      position: absolute; bottom: -2px; left: 0; right: 0;
+    }
+
+    /* ─── SECTIONS COMMON ─── */
+    section { position: relative; }
+
+    .section-header {
+      text-align: center; margin-bottom: 48px;
+    }
+    .section-label {
+      display: inline-block; background: var(--orange-light);
+      color: var(--orange-dark); font-weight: 800; font-size: 0.8rem;
+      padding: 5px 16px; border-radius: 50px; letter-spacing: 0.08em;
+      text-transform: uppercase; margin-bottom: 12px;
+    }
+    .section-title {
+      font-size: clamp(2rem, 4vw, 3rem);
+      color: var(--text-dark);
+    }
+    .section-title span { color: var(--orange); }
+    .section-desc {
+      font-size: 1.05rem; color: var(--text-mid); max-width: 580px;
+      margin: 12px auto 0; font-weight: 600;
+    }
+
+    /* ─── SOBRE NÓS ─── */
+    #sobre {
+      background: var(--white);
+      padding: 100px 5%;
+    }
+
+    .sobre-grid {
+      max-width: 1100px; margin: 0 auto;
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 60px; align-items: center;
+    }
+
+    .sobre-visual { position: relative; }
+
+    .sobre-img-box {
+      background: linear-gradient(135deg, var(--orange-light), var(--yellow-light));
+      border-radius: 30px;
+      padding: 40px;
+      display: flex; justify-content: center; align-items: center;
+      min-height: 380px;
+      border: 4px solid var(--orange-light);
+      box-shadow: var(--shadow-card);
+    }
+
+    .store-illustration { width: 100%; max-width: 300px; }
+
+    .sobre-badge-float {
+      position: absolute; background: var(--orange); color: var(--white);
+      border-radius: var(--radius-sm); padding: 14px 20px;
+      font-weight: 800; text-align: center;
+      box-shadow: var(--shadow);
+    }
+    .sobre-badge-float.top-right { top: -20px; right: -20px; }
+    .sobre-badge-float.bottom-left { bottom: -20px; left: -20px; background: var(--red); }
+    .sobre-badge-float .num { font-family: 'Fredoka One', cursive; font-size: 1.8rem; display: block; }
+    .sobre-badge-float .txt { font-size: 0.72rem; opacity: 0.9; }
+
+    .sobre-content h2 {
+      font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+      color: var(--text-dark); margin-bottom: 16px;
+    }
+    .sobre-content h2 span { color: var(--orange); }
+    .sobre-content p {
+      color: var(--text-mid); font-size: 1rem; font-weight: 600;
+      margin-bottom: 16px; line-height: 1.7;
+    }
+
+    .sobre-pillars {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 14px; margin-top: 28px;
+    }
+    .pillar {
+      background: var(--cream); border-radius: var(--radius-sm);
+      padding: 14px 16px; display: flex; align-items: center; gap: 10px;
+      border-left: 4px solid var(--orange);
+    }
+    .pillar-icon { font-size: 1.4rem; }
+    .pillar-text { font-weight: 700; font-size: 0.88rem; color: var(--text-dark); }
+
+    /* ─── CATEGORIAS ─── */
+    #categorias {
+      background: var(--cream); padding: 100px 5%;
+    }
+    #categorias .section-header { }
+
+    .categories-grid {
+      max-width: 1100px; margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+      gap: 20px;
+    }
+
+    .category-card {
+      background: var(--white); border-radius: var(--radius);
+      padding: 28px 16px; text-align: center;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.25s, box-shadow 0.25s;
+      cursor: pointer; text-decoration: none;
+      display: block; border: 3px solid transparent;
+    }
+    .category-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 40px rgba(255,107,26,0.2);
+      border-color: var(--orange);
+    }
+    .category-card:hover .cat-icon { transform: scale(1.2) rotate(-5deg); }
+    .cat-icon { font-size: 2.8rem; transition: transform 0.3s; display: block; margin-bottom: 10px; }
+    .cat-name { font-family: 'Fredoka One', cursive; font-size: 1rem; color: var(--text-dark); }
+    .cat-age { font-size: 0.72rem; font-weight: 700; color: var(--text-light); margin-top: 4px; }
+
+    /* ─── PRODUTOS ─── */
+    #produtos {
+      background: linear-gradient(180deg, var(--white) 0%, var(--orange-light) 100%);
+      padding: 100px 5%;
+    }
+
+    .products-grid {
+      max-width: 1200px; margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 28px;
+    }
+
+    .product-card {
+      background: var(--white); border-radius: var(--radius);
+      overflow: hidden; box-shadow: var(--shadow-card);
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+    .product-card:hover { transform: translateY(-6px); box-shadow: 0 16px 48px rgba(255,107,26,0.2); }
+
+    .product-img {
+      height: 200px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 5rem;
+      position: relative;
+    }
+    .product-badge {
+      position: absolute; top: 12px; left: 12px;
+      background: var(--red); color: var(--white);
+      font-weight: 800; font-size: 0.72rem; padding: 4px 10px;
+      border-radius: 50px;
+    }
+    .product-info { padding: 18px; }
+    .product-cat { font-size: 0.72rem; font-weight: 800; color: var(--orange); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 6px; }
+    .product-name { font-family: 'Fredoka One', cursive; font-size: 1.1rem; color: var(--text-dark); margin-bottom: 8px; }
+    .product-desc { font-size: 0.82rem; color: var(--text-light); font-weight: 600; margin-bottom: 14px; }
+    .product-footer { display: flex; align-items: center; justify-content: space-between; }
+    .product-price { font-family: 'Fredoka One', cursive; font-size: 1.3rem; color: var(--orange-dark); }
+    .product-price small { font-family: 'Nunito', sans-serif; font-size: 0.7rem; font-weight: 700; color: var(--text-light); display: block; margin-bottom: 2px; }
+    .btn-whatsapp-mini {
+      background: #25D366; color: var(--white);
+      border: none; border-radius: 50px; padding: 8px 16px;
+      font-weight: 800; font-size: 0.8rem; cursor: pointer;
+      text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
+      transition: background 0.2s, transform 0.2s;
+    }
+    .btn-whatsapp-mini:hover { background: #128C7E; transform: scale(1.05); }
+
+    .products-cta {
+      text-align: center; margin-top: 48px;
+    }
+
+    /* ─── DIFERENCIAIS ─── */
+    #diferenciais {
+      background: var(--orange);
+      padding: 100px 5%;
+    }
+    #diferenciais .section-label { background: rgba(255,255,255,0.25); color: var(--white); }
+    #diferenciais .section-title { color: var(--white); }
+    #diferenciais .section-title span { color: var(--yellow); }
+    #diferenciais .section-desc { color: rgba(255,255,255,0.85); }
+
+    .diferenciais-grid {
+      max-width: 1100px; margin: 0 auto;
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 24px;
+    }
+
+    .diferencial-card {
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(8px);
+      border: 2px solid rgba(255,255,255,0.3);
+      border-radius: var(--radius);
+      padding: 32px 24px; text-align: center;
+      transition: background 0.25s, transform 0.25s;
+    }
+    .diferencial-card:hover { background: rgba(255,255,255,0.25); transform: translateY(-6px); }
+    .dif-icon { font-size: 3rem; margin-bottom: 16px; display: block; }
+    .dif-title { font-family: 'Fredoka One', cursive; font-size: 1.3rem; color: var(--white); margin-bottom: 8px; }
+    .dif-desc { font-size: 0.88rem; font-weight: 600; color: rgba(255,255,255,0.85); }
+
+    /* ─── AVALIAÇÕES ─── */
+    #avaliacoes {
+      background: var(--white); padding: 100px 5%;
+    }
+
+    .reviews-grid {
+      max-width: 1100px; margin: 0 auto;
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .review-card {
+      background: var(--cream); border-radius: var(--radius);
+      padding: 28px; border: 2px solid var(--orange-light);
+      box-shadow: var(--shadow-card);
+      transition: transform 0.2s;
+    }
+    .review-card:hover { transform: translateY(-4px); }
+    .review-stars { color: #FFB800; font-size: 1.1rem; margin-bottom: 12px; }
+    .review-text { font-size: 0.95rem; font-weight: 600; color: var(--text-mid); margin-bottom: 16px; font-style: italic; line-height: 1.6; }
+    .review-author { display: flex; align-items: center; gap: 10px; }
+    .review-avatar {
+      width: 42px; height: 42px; border-radius: 50%;
+      background: var(--orange); display: flex; align-items: center;
+      justify-content: center; color: var(--white);
+      font-family: 'Fredoka One', cursive; font-size: 1.1rem;
+    }
+    .review-name { font-weight: 800; font-size: 0.9rem; color: var(--text-dark); }
+    .review-location { font-size: 0.75rem; color: var(--text-light); }
+
+    .reviews-cta-box {
+      max-width: 600px; margin: 48px auto 0;
+      background: linear-gradient(135deg, var(--orange-light), var(--yellow-light));
+      border-radius: var(--radius); padding: 32px;
+      text-align: center; border: 2px solid var(--orange-light);
+    }
+    .reviews-cta-box h3 { font-size: 1.6rem; color: var(--text-dark); margin-bottom: 8px; }
+    .reviews-cta-box p { font-size: 0.9rem; font-weight: 600; color: var(--text-mid); margin-bottom: 20px; }
+
+    /* ─── REGIÃO ─── */
+    #regiao {
+      background: var(--cream); padding: 100px 5%;
+    }
+
+    .regiao-layout {
+      max-width: 1100px; margin: 0 auto;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 48px;
+      align-items: start;
+    }
+
+    .regiao-map {
+      background: var(--white); border-radius: var(--radius);
+      overflow: hidden; box-shadow: var(--shadow-card);
+      border: 3px solid var(--orange-light);
+    }
+    .regiao-map iframe {
+      display: block; width: 100%; height: 380px; border: none;
+    }
+
+    .regiao-info h2 { font-size: 2rem; color: var(--text-dark); margin-bottom: 16px; }
+    .regiao-info h2 span { color: var(--orange); }
+    .regiao-info p { font-size: 0.95rem; font-weight: 600; color: var(--text-mid); margin-bottom: 28px; }
+
+    .cities-list {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+    }
+    .city-item {
+      display: flex; align-items: center; gap: 8px;
+      background: var(--white); border-radius: var(--radius-sm);
+      padding: 10px 14px; font-weight: 700; font-size: 0.9rem;
+      color: var(--text-dark); box-shadow: var(--shadow-card);
+      border-left: 4px solid var(--orange);
+    }
+    .city-item.main { border-left-color: var(--red); color: var(--red-dark); }
+    .city-pin { font-size: 1rem; }
+
+    /* ─── INSTAGRAM ─── */
+    #instagram {
+      background: linear-gradient(135deg, #833AB4 0%, #C13584 40%, #E1306C 70%, #FD1D1D 100%);
+      padding: 100px 5%;
+    }
+    #instagram .section-label { background: rgba(255,255,255,0.25); color: var(--white); }
+    #instagram .section-title { color: var(--white); }
+    #instagram .section-title span { color: #FFD700; }
+    #instagram .section-desc { color: rgba(255,255,255,0.85); }
+
+    .instagram-grid {
+      max-width: 1100px; margin: 0 auto;
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
+    }
+
+    .insta-post {
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(8px);
+      border: 2px solid rgba(255,255,255,0.25);
+      border-radius: var(--radius-sm);
+      aspect-ratio: 1;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      font-size: 3rem; gap: 8px;
+      transition: transform 0.25s, background 0.25s;
+      cursor: pointer;
+    }
+    .insta-post:hover { transform: scale(1.04); background: rgba(255,255,255,0.2); }
+    .insta-post span { font-size: 0.75rem; font-weight: 700; color: rgba(255,255,255,0.9); }
+
+    .instagram-cta {
+      text-align: center; margin-top: 36px;
+    }
+    .btn-instagram {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: var(--white); color: #C13584;
+      padding: 14px 32px; border-radius: 50px;
+      font-weight: 800; font-size: 1rem;
+      text-decoration: none; box-shadow: 0 6px 24px rgba(0,0,0,0.2);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .btn-instagram:hover { transform: translateY(-3px); box-shadow: 0 10px 32px rgba(0,0,0,0.25); }
+
+    /* ─── CONTATO ─── */
+    #contato {
+      background: var(--white); padding: 100px 5%;
+    }
+
+    .contato-layout {
+      max-width: 1100px; margin: 0 auto;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 48px;
+    }
+
+    .contato-info h2 { font-size: 2rem; color: var(--text-dark); margin-bottom: 20px; }
+    .contato-info h2 span { color: var(--orange); }
+
+    .contato-item {
+      display: flex; align-items: flex-start; gap: 14px;
+      padding: 18px; background: var(--cream);
+      border-radius: var(--radius-sm);
+      margin-bottom: 14px;
+    }
+    .contato-icon {
+      width: 46px; height: 46px; border-radius: 12px;
+      background: var(--orange); display: flex; align-items: center;
+      justify-content: center; font-size: 1.3rem; flex-shrink: 0;
+    }
+    .contato-item-text strong { display: block; font-weight: 800; font-size: 0.85rem; color: var(--text-dark); margin-bottom: 3px; }
+    .contato-item-text span { font-size: 0.9rem; font-weight: 600; color: var(--text-mid); }
+    .contato-item-text a { color: var(--orange-dark); text-decoration: none; font-weight: 700; }
+    .contato-item-text a:hover { text-decoration: underline; }
+
+    .contato-form { }
+    .contato-form h3 { font-size: 1.6rem; color: var(--text-dark); margin-bottom: 20px; }
+
+    .form-group { margin-bottom: 16px; }
+    .form-label { display: block; font-weight: 700; font-size: 0.85rem; color: var(--text-dark); margin-bottom: 6px; }
+    .form-input, .form-select, .form-textarea {
+      width: 100%; padding: 12px 16px;
+      border: 2px solid var(--orange-light);
+      border-radius: var(--radius-sm);
+      font-family: 'Nunito', sans-serif; font-size: 0.95rem; font-weight: 600;
+      color: var(--text-dark); background: var(--cream);
+      transition: border-color 0.2s, box-shadow 0.2s;
+      outline: none;
+    }
+    .form-input:focus, .form-select:focus, .form-textarea:focus {
+      border-color: var(--orange);
+      box-shadow: 0 0 0 3px rgba(255,107,26,0.15);
+    }
+    .form-textarea { resize: vertical; min-height: 110px; }
+
+    .btn-submit {
+      width: 100%; padding: 14px;
+      background: var(--orange); color: var(--white);
+      border: none; border-radius: 50px;
+      font-family: 'Fredoka One', cursive; font-size: 1.1rem;
+      cursor: pointer; transition: background 0.2s, transform 0.2s;
+      box-shadow: 0 6px 20px rgba(255,107,26,0.35);
+    }
+    .btn-submit:hover { background: var(--orange-dark); transform: translateY(-2px); }
+
+    /* ─── MISSÃO BANNER ─── */
+    #missao {
+      background: linear-gradient(135deg, var(--text-dark) 0%, #2D1B69 100%);
+      padding: 80px 5%;
+    }
+
+    .missao-inner {
+      max-width: 800px; margin: 0 auto; text-align: center;
+    }
+    .missao-icon { font-size: 3rem; margin-bottom: 16px; }
+    .missao-inner h2 { font-size: clamp(1.8rem, 3.5vw, 2.6rem); color: var(--white); margin-bottom: 16px; }
+    .missao-inner p { font-size: 1.1rem; font-weight: 600; color: rgba(255,255,255,0.8); font-style: italic; line-height: 1.7; max-width: 640px; margin: 0 auto 32px; }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: var(--text-dark); padding: 60px 5% 30px;
+    }
+
+    .footer-grid {
+      max-width: 1100px; margin: 0 auto;
+      display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px;
+      margin-bottom: 40px;
+    }
+
+    .footer-brand { }
+    .footer-logo-text { font-family: 'Fredoka One', cursive; font-size: 1.5rem; color: var(--orange); margin-bottom: 10px; }
+    .footer-tagline { font-size: 0.88rem; font-weight: 600; color: rgba(255,255,255,0.6); margin-bottom: 16px; max-width: 240px; line-height: 1.6; }
+    .footer-social { display: flex; gap: 10px; }
+    .social-btn {
+      width: 40px; height: 40px; border-radius: 10px;
+      background: rgba(255,255,255,0.1);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem; text-decoration: none;
+      transition: background 0.2s, transform 0.2s;
+    }
+    .social-btn:hover { background: var(--orange); transform: translateY(-2px); }
+
+    .footer-col h4 { font-family: 'Fredoka One', cursive; font-size: 1.1rem; color: var(--white); margin-bottom: 16px; }
+    .footer-col ul { list-style: none; }
+    .footer-col ul li { margin-bottom: 8px; }
+    .footer-col ul li a {
+      text-decoration: none; font-size: 0.88rem; font-weight: 600;
+      color: rgba(255,255,255,0.55); transition: color 0.2s;
+    }
+    .footer-col ul li a:hover { color: var(--orange); }
+
+    .footer-bottom {
+      max-width: 1100px; margin: 0 auto;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 24px;
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; flex-wrap: wrap;
+    }
+    .footer-bottom p { font-size: 0.8rem; font-weight: 600; color: rgba(255,255,255,0.4); }
+
+    /* ─── FLOATING WA BUTTON ─── */
+    .whatsapp-float {
+      position: fixed; bottom: 28px; right: 28px; z-index: 9999;
+      width: 60px; height: 60px; border-radius: 50%;
+      background: #25D366;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 6px 24px rgba(37,211,102,0.45);
+      text-decoration: none;
+      transition: transform 0.2s, box-shadow 0.2s;
+      animation: wa-pulse 2.5s ease-in-out infinite;
+    }
+    .whatsapp-float:hover { transform: scale(1.12); box-shadow: 0 10px 36px rgba(37,211,102,0.55); }
+    .whatsapp-float svg { width: 32px; height: 32px; fill: var(--white); }
+
+    @keyframes wa-pulse {
+      0%, 100% { box-shadow: 0 6px 24px rgba(37,211,102,0.45), 0 0 0 0 rgba(37,211,102,0.4); }
+      50% { box-shadow: 0 6px 24px rgba(37,211,102,0.45), 0 0 0 12px rgba(37,211,102,0); }
+    }
+
+    .wa-tooltip {
+      position: absolute; right: 70px; top: 50%; transform: translateY(-50%);
+      background: var(--text-dark); color: var(--white);
+      font-weight: 800; font-size: 0.78rem; white-space: nowrap;
+      padding: 6px 12px; border-radius: 8px;
+      opacity: 0; pointer-events: none;
+      transition: opacity 0.2s;
+    }
+    .whatsapp-float:hover .wa-tooltip { opacity: 1; }
+
+    /* ─── WAVES ─── */
+    .wave-top, .wave-bottom { width: 100%; display: block; }
+
+    /* ─── SCROLL ANIMATIONS ─── */
+    .fade-up {
+      opacity: 0; transform: translateY(30px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 900px) {
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .hero-content { grid-template-columns: 1fr; text-align: center; }
+      .hero-mascot-wrapper { order: -1; }
+      .hero-buttons { justify-content: center; }
+      .hero-stats { justify-content: center; }
+      .sobre-grid { grid-template-columns: 1fr; }
+      .sobre-visual { order: -1; }
+      .regiao-layout { grid-template-columns: 1fr; }
+      .contato-layout { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .instagram-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 600px) {
+      .footer-grid { grid-template-columns: 1fr; }
+      .instagram-grid { grid-template-columns: repeat(2, 1fr); }
+      .products-grid { grid-template-columns: 1fr; }
+      .sobre-pillars { grid-template-columns: 1fr; }
+      .cities-list { grid-template-columns: 1fr; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+    }
+
+    /* ─── SECTION WAVE SEPARATOR ─── */
+    .wave-sep { line-height: 0; }
+    .wave-sep svg { display: block; width: 100%; }
+  </style>
+</head>
+<body>
+
+<!-- ══════════════════════════════ NAVBAR ══════════════════════════════ -->
+<nav role="navigation" aria-label="Menu principal">
+  <a href="#hero" class="nav-logo" aria-label="Diversão com a Maggie - Início">
+    <!-- Mini bear logo -->
+    <svg class="nav-logo-icon" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <circle cx="22" cy="22" r="22" fill="#FF6B1A"/>
+      <circle cx="14" cy="14" r="5" fill="#7B3F00"/>
+      <circle cx="30" cy="14" r="5" fill="#7B3F00"/>
+      <ellipse cx="22" cy="26" rx="12" ry="11" fill="#A0522D"/>
+      <ellipse cx="22" cy="24" rx="10" ry="9" fill="#C8845A"/>
+      <ellipse cx="22" cy="30" rx="5" ry="4" fill="#A0522D"/>
+      <circle cx="17" cy="22" r="2" fill="#1A1A2E"/>
+      <circle cx="27" cy="22" r="2" fill="#1A1A2E"/>
+      <ellipse cx="22" cy="27" rx="2.5" ry="1.5" fill="#7B3F00"/>
+    </svg>
+    <div class="nav-logo-text">Diversão com a Maggie <span>Brinquedos & Diversão 🧸</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#sobre">Sobre</a></li>
+    <li><a href="#categorias">Categorias</a></li>
+    <li><a href="#produtos">Produtos</a></li>
+    <li><a href="#regiao">Região</a></li>
+    <li><a href="#contato">Contato</a></li>
+  </ul>
+  <a href="https://wa.me/5518991337906?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações!" target="_blank" rel="noopener" class="nav-cta" aria-label="Falar no WhatsApp">💬 WhatsApp</a>
+  <button class="hamburger" aria-label="Abrir menu" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile menu -->
+<nav class="mobile-menu" id="mobileMenu" aria-label="Menu mobile">
+  <a href="#sobre" onclick="toggleMenu()">Sobre Nós</a>
+  <a href="#categorias" onclick="toggleMenu()">Categorias</a>
+  <a href="#produtos" onclick="toggleMenu()">Produtos</a>
+  <a href="#diferenciais" onclick="toggleMenu()">Diferenciais</a>
+  <a href="#regiao" onclick="toggleMenu()">Região</a>
+  <a href="#instagram" onclick="toggleMenu()">Instagram</a>
+  <a href="#contato" onclick="toggleMenu()">Contato</a>
+  <a href="https://wa.me/5518991337906?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações!" target="_blank" rel="noopener" style="color:#25D366; border-bottom:none;">💬 Falar no WhatsApp</a>
+</nav>
+
+<!-- ══════════════════════════════ HERO ══════════════════════════════ -->
+<section id="hero" aria-label="Banner principal">
+  <div class="hero-bg-shapes" aria-hidden="true">
+    <div class="hero-circle"></div>
+    <div class="hero-circle"></div>
+    <div class="hero-circle"></div>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-text">
+      <div class="hero-badge">🏆 &nbsp;+5 anos de experiência em Guararapes</div>
+      <h1 class="hero-title">Diversão com a <span>Maggie</span></h1>
+      <p class="hero-slogan">"Diversão é aqui, com a Maggie!" 🎉</p>
+      <p class="hero-desc">Brinquedos educativos, importados e acessíveis para crianças de 0 a 12 anos. Qualidade, carinho e diversão garantidos em cada produto!</p>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-num">+5</div>
+          <div class="hero-stat-label">Anos de Experiência</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">3K+</div>
+          <div class="hero-stat-label">Avaliações no Google</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">9</div>
+          <div class="hero-stat-label">Cidades Atendidas</div>
+        </div>
+      </div>
+      <div class="hero-buttons">
+        <a href="https://wa.me/5518991337906?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações%20sobre%20os%20produtos!" target="_blank" rel="noopener" class="btn-primary">
+          💬 Falar no WhatsApp
+        </a>
+        <a href="#categorias" class="btn-secondary">
+          🧸 Ver Catálogo
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-mascot-wrapper" aria-label="Mascote Maggie Bear">
+      <div class="mascot-glow" aria-hidden="true"></div>
+      <div class="speech-bubble" aria-label="Olá! Seja bem-vindo!">Olá! Seja bem-vindo! 🎈</div>
+      <!-- MAGGIE BEAR SVG MASCOT -->
+      <svg class="hero-mascot-svg" viewBox="0 0 400 480" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mascote Maggie Bear - urso de pelúcia simpático">
+        <!-- Shadow -->
+        <ellipse cx="200" cy="470" rx="90" ry="18" fill="rgba(0,0,0,0.15)"/>
+
+        <!-- Ears -->
+        <circle cx="110" cy="130" r="48" fill="#7B3F00"/>
+        <circle cx="110" cy="130" r="34" fill="#C8845A"/>
+        <circle cx="290" cy="130" r="48" fill="#7B3F00"/>
+        <circle cx="290" cy="130" r="34" fill="#C8845A"/>
+
+        <!-- Body (orange shirt) -->
+        <ellipse cx="200" cy="360" rx="110" ry="100" fill="#FF6B1A"/>
+        <!-- Shirt collar area -->
+        <path d="M148 290 Q200 320 252 290" stroke="rgba(255,255,255,0.4)" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+        <!-- Head -->
+        <circle cx="200" cy="195" r="115" fill="#7B3F00"/>
+        <circle cx="200" cy="195" r="102" fill="#C8845A"/>
+
+        <!-- Face light -->
+        <ellipse cx="200" cy="215" rx="62" ry="52" fill="#E8A878"/>
+
+        <!-- Eyes -->
+        <circle cx="168" cy="185" r="20" fill="white"/>
+        <circle cx="232" cy="185" r="20" fill="white"/>
+        <circle cx="172" cy="188" r="13" fill="#1A1A2E"/>
+        <circle cx="236" cy="188" r="13" fill="#1A1A2E"/>
+        <!-- Pupils shine -->
+        <circle cx="176" cy="184" r="5" fill="white"/>
+        <circle cx="240" cy="184" r="5" fill="white"/>
+
+        <!-- Eyebrows (friendly arched) -->
+        <path d="M152 167 Q168 156 184 164" stroke="#7B3F00" stroke-width="5" stroke-linecap="round" fill="none"/>
+        <path d="M216 164 Q232 156 248 167" stroke="#7B3F00" stroke-width="5" stroke-linecap="round" fill="none"/>
+
+        <!-- Nose -->
+        <ellipse cx="200" cy="218" rx="16" ry="11" fill="#7B3F00"/>
+        <ellipse cx="200" cy="216" rx="10" ry="7" fill="#A05030"/>
+
+        <!-- Smile -->
+        <path d="M174 238 Q200 262 226 238" stroke="#7B3F00" stroke-width="5" stroke-linecap="round" fill="none"/>
+
+        <!-- Cheeks blush -->
+        <ellipse cx="148" cy="222" rx="20" ry="14" fill="rgba(255,100,80,0.3)"/>
+        <ellipse cx="252" cy="222" rx="20" ry="14" fill="rgba(255,100,80,0.3)"/>
+
+        <!-- Shirt details -->
+        <!-- Orange shirt body (over belly) -->
+        <path d="M110 310 Q120 460 200 468 Q280 460 290 310 Q250 345 200 345 Q150 345 110 310Z" fill="#FF6B1A"/>
+        <!-- Shirt highlight -->
+        <path d="M148 310 Q160 380 200 395 Q240 380 252 310" stroke="rgba(255,255,255,0.2)" stroke-width="2" fill="rgba(255,255,255,0.08)"/>
+
+        <!-- Star on shirt -->
+        <g transform="translate(200,370)">
+          <polygon points="0,-18 4.5,-6 17,-6 7,2 11,14 0,6 -11,14 -7,2 -17,-6 -4.5,-6" fill="#FFD60A"/>
+        </g>
+
+        <!-- Arms -->
+        <!-- Left arm -->
+        <path d="M90 310 Q40 340 35 390 Q55 400 75 380 Q90 360 110 340Z" fill="#A0522D"/>
+        <ellipse cx="52" cy="393" rx="22" ry="18" fill="#C8845A"/>
+        <!-- Right arm -->
+        <path d="M310 310 Q360 340 365 390 Q345 400 325 380 Q310 360 290 340Z" fill="#A0522D"/>
+        <ellipse cx="348" cy="393" rx="22" ry="18" fill="#C8845A"/>
+
+        <!-- Left hand holding toy block -->
+        <rect x="20" y="405" width="38" height="38" rx="8" fill="#FFD60A"/>
+        <text x="39" y="430" font-size="22" text-anchor="middle" fill="#FF6B1A">A</text>
+        <!-- Right hand holding star wand -->
+        <line x1="348" y1="404" x2="348" y2="430" stroke="#8B4513" stroke-width="5" stroke-linecap="round"/>
+        <polygon points="348,390 352,402 365,402 354,410 358,422 348,414 338,422 342,410 331,402 344,402" fill="#FFD60A"/>
+
+        <!-- Legs -->
+        <!-- Left leg -->
+        <ellipse cx="160" cy="455" rx="32" ry="22" fill="#A0522D"/>
+        <ellipse cx="152" cy="465" rx="26" ry="16" fill="#C8845A"/>
+        <!-- Right leg -->
+        <ellipse cx="240" cy="455" rx="32" ry="22" fill="#A0522D"/>
+        <ellipse cx="248" cy="465" rx="26" ry="16" fill="#C8845A"/>
+
+        <!-- Floating stars -->
+        <polygon points="355,80 358,90 369,90 360,96 363,107 355,100 347,107 350,96 341,90 352,90" fill="#FFD60A" opacity="0.9"/>
+        <polygon points="42,180 44,188 53,188 46,193 48,201 42,196 36,201 38,193 31,188 40,188" fill="#FFD60A" opacity="0.8"/>
+        <circle cx="365" cy="155" r="8" fill="rgba(255,255,255,0.6)"/>
+        <circle cx="32" cy="100" r="6" fill="rgba(255,255,255,0.5)"/>
+      </svg>
+    </div>
+  </div>
+
+  <div class="hero-wave" aria-hidden="true">
+    <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#ffffff"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ══════════════════════════════ SOBRE ══════════════════════════════ -->
+<section id="sobre" aria-labelledby="sobre-title">
+  <div class="sobre-grid">
+    <div class="sobre-visual fade-up">
+      <div class="sobre-img-box">
+        <!-- Store illustration -->
+        <svg class="store-illustration" viewBox="0 0 300 280" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Ilustração da loja de brinquedos">
+          <!-- Building -->
+          <rect x="30" y="80" width="240" height="180" rx="12" fill="#FFF0E8"/>
+          <rect x="30" y="80" width="240" height="60" rx="12" fill="#FF6B1A"/>
+          <!-- Sign -->
+          <rect x="60" y="90" width="180" height="40" rx="8" fill="#FFD60A"/>
+          <text x="150" y="116" font-family="sans-serif" font-weight="900" font-size="16" text-anchor="middle" fill="#7B3F00">🧸 Maggie</text>
+          <!-- Door -->
+          <rect x="120" y="180" width="60" height="80" rx="8" fill="#A0522D"/>
+          <circle cx="170" cy="220" r="5" fill="#FFD60A"/>
+          <!-- Windows -->
+          <rect x="50" y="160" width="50" height="50" rx="6" fill="#ADE8F4" stroke="#FF6B1A" stroke-width="3"/>
+          <rect x="200" y="160" width="50" height="50" rx="6" fill="#ADE8F4" stroke="#FF6B1A" stroke-width="3"/>
+          <!-- Sun -->
+          <circle cx="255" cy="40" r="28" fill="#FFD60A"/>
+          <!-- Sun rays -->
+          <line x1="255" y1="5" x2="255" y2="1" stroke="#FFD60A" stroke-width="4" stroke-linecap="round"/>
+          <line x1="255" y1="75" x2="255" y2="79" stroke="#FFD60A" stroke-width="4" stroke-linecap="round"/>
+          <line x1="220" y1="40" x2="216" y2="40" stroke="#FFD60A" stroke-width="4" stroke-linecap="round"/>
+          <line x1="290" y1="40" x2="294" y2="40" stroke="#FFD60A" stroke-width="4" stroke-linecap="round"/>
+          <!-- Toys on ground -->
+          <circle cx="60" cy="270" r="16" fill="#E63946"/>
+          <rect x="200" y="255" width="30" height="25" rx="4" fill="#2196F3"/>
+          <polygon points="255,270 275,270 265,250" fill="#4CAF50"/>
+          <!-- Grass -->
+          <path d="M0,275 Q75,260 150,275 Q225,260 300,275 L300,280 L0,280Z" fill="#66BB6A"/>
+        </svg>
+      </div>
+      <div class="sobre-badge-float top-right" aria-label="Mais de 5 anos de experiência">
+        <span class="num">+5</span>
+        <span class="txt">Anos de Experiência</span>
+      </div>
+      <div class="sobre-badge-float bottom-left" aria-label="Mais de 3000 avaliações positivas">
+        <span class="num">3K+</span>
+        <span class="txt">⭐ Avaliações Positivas</span>
+      </div>
+    </div>
+
+    <div class="sobre-content fade-up">
+      <div class="section-label">Nossa História</div>
+      <h2 id="sobre-title">A loja que chegou para <span>transformar</span> a infância</h2>
+      <p>A <strong>Diversão com a Maggie</strong> nasceu do sonho de levar alegria genuína às famílias de Guararapes e região. Com muito amor, dedicação e um olhar especial para as necessidades de cada criança, construímos uma loja que é muito mais que um espaço de compras — é um destino de diversão e descobertas.</p>
+      <p>Em mais de 5 anos de atuação, conquistamos a confiança de mais de 3.000 famílias que nos deixaram avaliações positivas, tornando-nos referência em brinquedos educativos, importados e difíceis de encontrar na região.</p>
+      <p>Nossos clientes são pais, mães, avós e padrinhos que querem presentear com qualidade, significado e alegria. E nós estamos aqui para ajudar em cada escolha!</p>
+
+      <div class="sobre-pillars">
+        <div class="pillar"><span class="pillar-icon">🎓</span><span class="pillar-text">Brinquedos Educativos</span></div>
+        <div class="pillar"><span class="pillar-icon">🌍</span><span class="pillar-text">Importados Exclusivos</span></div>
+        <div class="pillar"><span class="pillar-icon">💚</span><span class="pillar-text">Preços Acessíveis</span></div>
+        <div class="pillar"><span class="pillar-icon">🚚</span><span class="pillar-text">Entrega na Região</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Wave -->
+<div class="wave-sep" aria-hidden="true">
+  <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0,30 C480,60 960,0 1440,30 L1440,60 L0,60Z" fill="#FFF8F0"/>
+  </svg>
+</div>
+
+<!-- ══════════════════════════════ CATEGORIAS ══════════════════════════════ -->
+<section id="categorias" aria-labelledby="cat-title">
+  <div class="section-header fade-up">
+    <div class="section-label">Explore</div>
+    <h2 class="section-title" id="cat-title">Nossas <span>Categorias</span></h2>
+    <p class="section-desc">Brinquedos para cada fase, interesse e sonho da criançada!</p>
+  </div>
+
+  <div class="categories-grid" role="list">
+    <a href="https://wa.me/5518991337906?text=Olá!%20Quero%20ver%20brinquedos%20para%20bebês!" target="_blank" rel="noopener" class="category-card fade-up" role="listitem" aria-label="Categoria: Bebês">
+      <span class="cat-icon" aria-hidden="true">👶</span>
+      <div class="cat-name">Bebês</div>
+      <div class="cat-age">0 a 2 anos</div>
+    </a>
+    <a href="https://wa.me/5518991337906?text=Olá!%20Quero%20ver%20brinquedos%20educativos!" target="_blank" rel="noopener" class="category-card fade-up" role="listitem" aria-label="Categoria: Educativos">
+      <span class="cat-icon" aria-hidden="true">🔢</span>
+      <div class="cat-name">Educativos</div>
+      <div class="cat-age">1 a 10 anos</div>
+    </a>
+    <a href="https://wa.me/5518991337906?text=Olá!%20Quero%20ver%20bonecas!" target="_blank" rel="noopener" class="category-card fade-up" role="listitem" aria-label="Categoria: Bonecas">
+      <span class="cat-icon" aria-hidden="true">🪆</span>
+      <div class="cat-name">Bonecas</div>
+      <div class="cat-age">2 a 12 anos</div>
+    </a>
+    <a href="https://wa.me/5518991337906?text=Olá!%20Quero%20ver%20carrinhos!" target="_blank" rel="noopener" class="category-card fade-up" role="listitem" aria-label="Categoria: Carrinhos">
+      <span class="cat-icon" aria-hidden="true">🚗</span>
+      <div class="cat-name">Carrinhos</div>
+      <div class="cat-age">2 a 12 anos</div>
+    </a>
+    <a href="https://wa.me/5518991337906?text=Olá!%20Quero%20ver%20jogos%20de%20tabuleiro!" target="_blank" rel="noopener" class="category-card fade-up" role="listitem" aria-label="Categoria: Jogos de Tabuleiro">
+      <span class="cat-icon" aria-hidden="true">🎲</span>
+      <div class="cat-name">Jogos de Tabuleiro</div>
+      <div class="cat-age">4 a 12 anos</div>
+    </a>
+    <a href="https://wa.me/5518991337906?text=Olá!%20Quero%20ver%20quebra-cabeças!" target="_blank" rel="noopener" class="category-card fade-up" role="listitem" aria-label="Categoria: Quebra-cabeças">
+      <span class="cat-icon" aria-hidden="true">🧩</span>
+      <div class="cat-name">Quebra-cabeças</div>
+      <div class="cat-age">3 a 12 anos</div>
+    </a>
+    <a href="https://wa.me/5518991337906?text=Olá!%20Quero%20ver%20pelúcias!" target="_blank" rel="noopener" class="category-card fade-up" role="listitem" aria-label="Categoria: Pelúcias">
+      <span class="cat-icon" aria-hidden="true">🧸</span>
+      <div class="cat-name">Pelúcias</div>
+      <div class="cat-age">0 a 12 anos</div>
+    </a>
+    <a href="https://wa.me/5518991337906?text=Olá!%20Quero%20ver%20todos%20os%20brinquedos!" target="_blank" rel="noopener" class="category-card fade-up" style="background:var(--orange-light); border:3px dashed var(--orange);" role="listitem" aria-label="Ver tudo">
+      <span class="cat-icon" aria-hidden="true">🎁</span>
+      <div class="cat-name">Ver Tudo</div>
+      <div class="cat-age">Todas as idades</div>
+    </a>
+  </div>
+</section>
+
+<!-- Wave -->
+<div class="wave-sep" aria-hidden="true">
+  <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0,20 C480,60 960,0 1440,20 L1440,60 L0,60Z" fill="white"/>
+  </svg>
+</div>
+
+<!-- ══════════════════════════════ PRODUTOS ══════════════════════════════ -->
+<section id="produtos" aria-labelledby="prod-title">
+  <div class="section-header fade-up">
+    <div class="section-label">Destaques</div>
+    <h2 class="section-title" id="prod-title">Produtos em <span>Destaque</span></h2>
+    <p class="section-desc">Seleção especial dos brinquedos mais amados pelas crianças e famílias!</p>
+  </div>
+
+  <div class="products-grid">
+    <div class="product-card fade-up">
+      <div class="product-img" style="background:linear-gradient(135deg,#FFE8D6,#FFF9C4);">
+        <span aria-hidden="true">🧩</span>
+        <div class="product-badge">IMPORTADO</div>
+      </div>
+      <div class="product-info">
+        <div class="product-cat">Educativo</div>
+        <div class="product-name">Quebra-cabeça 3D Floresta</div>
+        <div class="product-desc">Estimula raciocínio, coordenação e criatividade. Perfeito para 4+ anos.</div>
+        <div class="product-footer">
+          <div class="product-price"><small>A partir de</small>R$ 49,90</div>
+          <a href="https://wa.me/5518991337906?text=Olá!%20Tenho%20interesse%20no%20Quebra-cabeça%203D%20Floresta!" target="_blank" rel="noopener" class="btn-whatsapp-mini" aria-label="Perguntar sobre Quebra-cabeça 3D Floresta">💬 Pedir</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card fade-up">
+      <div class="product-img" style="background:linear-gradient(135deg,#FFD6D6,#FFE8D6);">
+        <span aria-hidden="true">🪆</span>
+        <div class="product-badge">MAIS VENDIDO</div>
+      </div>
+      <div class="product-info">
+        <div class="product-cat">Bonecas</div>
+        <div class="product-name">Boneca Interativa Canta</div>
+        <div class="product-desc">Canta músicas em português, fala e dança. Diversão garantida!</div>
+        <div class="product-footer">
+          <div class="product-price"><small>A partir de</small>R$ 89,90</div>
+          <a href="https://wa.me/5518991337906?text=Olá!%20Tenho%20interesse%20na%20Boneca%20Interativa!" target="_blank" rel="noopener" class="btn-whatsapp-mini" aria-label="Perguntar sobre Boneca Interativa">💬 Pedir</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card fade-up">
+      <div class="product-img" style="background:linear-gradient(135deg,#D6E8FF,#D6F5FF);">
+        <span aria-hidden="true">🚗</span>
+        <div class="product-badge">NOVIDADE</div>
+      </div>
+      <div class="product-info">
+        <div class="product-cat">Carrinhos</div>
+        <div class="product-name">Garagem Radical c/ Rampa</div>
+        <div class="product-desc">Pista com 3 andares e lançador turbo. Super diversão para meninos!</div>
+        <div class="product-footer">
+          <div class="product-price"><small>A partir de</small>R$ 129,90</div>
+          <a href="https://wa.me/5518991337906?text=Olá!%20Tenho%20interesse%20na%20Garagem%20Radical!" target="_blank" rel="noopener" class="btn-whatsapp-mini" aria-label="Perguntar sobre Garagem Radical">💬 Pedir</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card fade-up">
+      <div class="product-img" style="background:linear-gradient(135deg,#D6FFE8,#FFE8D6);">
+        <span aria-hidden="true">🧸</span>
+      </div>
+      <div class="product-info">
+        <div class="product-cat">Pelúcias</div>
+        <div class="product-name">Urso Maggie Especial</div>
+        <div class="product-desc">Nossa pelúcia exclusiva, macia e carinhosa. O presente perfeito!</div>
+        <div class="product-footer">
+          <div class="product-price"><small>A partir de</small>R$ 59,90</div>
+          <a href="https://wa.me/5518991337906?text=Olá!%20Tenho%20interesse%20no%20Urso%20Maggie!" target="_blank" rel="noopener" class="btn-whatsapp-mini" aria-label="Perguntar sobre Urso Maggie">💬 Pedir</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card fade-up">
+      <div class="product-img" style="background:linear-gradient(135deg,#FFF9C4,#D6FFE8);">
+        <span aria-hidden="true">🎲</span>
+        <div class="product-badge">FAMÍLIA</div>
+      </div>
+      <div class="product-info">
+        <div class="product-cat">Jogos de Tabuleiro</div>
+        <div class="product-name">Jogo da Memória Animal</div>
+        <div class="product-desc">Desenvolve memória e atenção. Ideal para toda a família!</div>
+        <div class="product-footer">
+          <div class="product-price"><small>A partir de</small>R$ 34,90</div>
+          <a href="https://wa.me/5518991337906?text=Olá!%20Tenho%20interesse%20no%20Jogo%20da%20Memória!" target="_blank" rel="noopener" class="btn-whatsapp-mini" aria-label="Perguntar sobre Jogo da Memória">💬 Pedir</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card fade-up">
+      <div class="product-img" style="background:linear-gradient(135deg,#FFD6F5,#D6D6FF);">
+        <span aria-hidden="true">👶</span>
+        <div class="product-badge">BEBÊS</div>
+      </div>
+      <div class="product-info">
+        <div class="product-cat">Bebês</div>
+        <div class="product-name">Kit Chocalho Sensorial</div>
+        <div class="product-desc">Conjunto com 6 peças para estimular os sentidos do bebê.</div>
+        <div class="product-footer">
+          <div class="product-price"><small>A partir de</small>R$ 44,90</div>
+          <a href="https://wa.me/5518991337906?text=Olá!%20Tenho%20interesse%20no%20Kit%20Chocalho%20Sensorial!" target="_blank" rel="noopener" class="btn-whatsapp-mini" aria-label="Perguntar sobre Kit Chocalho">💬 Pedir</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="products-cta fade-up">
+    <p style="font-size:0.9rem;font-weight:700;color:var(--text-light);margin-bottom:16px;">Estes são apenas alguns exemplos. Temos centenas de produtos!</p>
+    <a href="https://wa.me/5518991337906?text=Olá!%20Quero%20ver%20o%20catálogo%20completo%20de%20brinquedos!" target="_blank" rel="noopener" class="btn-primary" style="background:var(--orange);color:white;">
+      🛒 Ver Catálogo Completo no WhatsApp
+    </a>
+  </div>
+</section>
+
+<!-- Wave -->
+<div class="wave-sep" aria-hidden="true">
+  <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0,40 C360,0 1080,60 1440,20 L1440,60 L0,60Z" fill="#FF6B1A"/>
+  </svg>
+</div>
+
+<!-- ══════════════════════════════ DIFERENCIAIS ══════════════════════════════ -->
+<section id="diferenciais" aria-labelledby="dif-title">
+  <div class="section-header fade-up">
+    <div class="section-label">Por que nos escolher?</div>
+    <h2 class="section-title" id="dif-title">Nossos <span>Diferenciais</span></h2>
+    <p class="section-desc">Mais do que brinquedos — oferecemos experiências e momentos inesquecíveis!</p>
+  </div>
+
+  <div class="diferenciais-grid">
+    <div class="diferencial-card fade-up">
+      <span class="dif-icon" aria-hidden="true">🎓</span>
+      <div class="dif-title">Produtos Educativos</div>
+      <div class="dif-desc">Brinquedos que estimulam o desenvolvimento cognitivo, criatividade e habilidades motoras das crianças.</div>
+    </div>
+    <div class="diferencial-card fade-up">
+      <span class="dif-icon" aria-hidden="true">🌍</span>
+      <div class="dif-title">Brinquedos Importados</div>
+      <div class="dif-desc">Trabalhamos com produtos importados de alta qualidade, difíceis de encontrar nas lojas comuns da região.</div>
+    </div>
+    <div class="diferencial-card fade-up">
+      <span class="dif-icon" aria-hidden="true">💰</span>
+      <div class="dif-title">Preços Acessíveis</div>
+      <div class="dif-desc">Qualidade não precisa ser sinônimo de caro. Temos opções para todos os orçamentos, sem abrir mão da qualidade.</div>
+    </div>
+    <div class="diferencial-card fade-up">
+      <span class="dif-icon" aria-hidden="true">🤝</span>
+      <div class="dif-title">Atendimento Personalizado</div>
+      <div class="dif-desc">Nossa equipe ajuda a encontrar o brinquedo ideal para cada criança, faixa etária e ocasião especial.</div>
+    </div>
+    <div class="diferencial-card fade-up">
+      <span class="dif-icon" aria-hidden="true">🚚</span>
+      <div class="dif-title">Entrega na Região</div>
+      <div class="dif-desc">Entregamos em Guararapes, Araçatuba, Birigui e toda a região noroeste paulista. Consulte condições!</div>
+    </div>
+    <div class="diferencial-card fade-up">
+      <span class="dif-icon" aria-hidden="true">⭐</span>
+      <div class="dif-title">+3.000 Avaliações</div>
+      <div class="dif-desc">Mais de 3.000 avaliações positivas no Google atestam nossa qualidade, confiança e compromisso com os clientes.</div>
+    </div>
+  </div>
+</section>
+
+<!-- Wave -->
+<div class="wave-sep" aria-hidden="true">
+  <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0,20 C360,60 1080,0 1440,40 L1440,60 L0,60Z" fill="white"/>
+  </svg>
+</div>
+
+<!-- ══════════════════════════════ AVALIAÇÕES ══════════════════════════════ -->
+<section id="avaliacoes" aria-labelledby="av-title">
+  <div class="section-header fade-up">
+    <div class="section-label">Quem nos ama, fala!</div>
+    <h2 class="section-title" id="av-title">O que dizem nossos <span>Clientes</span></h2>
+    <p class="section-desc">Mais de 3.000 famílias satisfeitas. Veja o que estão falando sobre a Maggie!</p>
+  </div>
+
+  <div class="reviews-grid">
+    <div class="review-card fade-up">
+      <div class="review-stars" aria-label="5 estrelas">⭐⭐⭐⭐⭐</div>
+      <p class="review-text">"Loja incrível! Encontrei brinquedos que não achava em lugar nenhum em Araçatuba. Atendimento super simpático e entrega rápida. Minha filha amou o presente!"</p>
+      <div class="review-author">
+        <div class="review-avatar" aria-hidden="true">A</div>
+        <div>
+          <div class="review-name">Ana Carolina M.</div>
+          <div class="review-location">📍 Araçatuba</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="review-card fade-up">
+      <div class="review-stars" aria-label="5 estrelas">⭐⭐⭐⭐⭐</div>
+      <p class="review-text">"Comprei um quebra-cabeça educativo e fiquei impressionado com a qualidade. Preço justo e a Maggie ainda me ajudou a escolher o melhor para a idade do meu neto!"</p>
+      <div class="review-author">
+        <div class="review-avatar" style="background:var(--red);" aria-hidden="true">J</div>
+        <div>
+          <div class="review-name">José Roberto T.</div>
+          <div class="review-location">📍 Guararapes</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="review-card fade-up">
+      <div class="review-stars" aria-label="5 estrelas">⭐⭐⭐⭐⭐</div>
+      <p class="review-text">"Melhor loja de brinquedos da região! Variedade enorme, brinquedos importados que nunca tinha visto por aqui. Recomendo de olhos fechados para todos os pais!"</p>
+      <div class="review-author">
+        <div class="review-avatar" style="background:#9C27B0;" aria-hidden="true">F</div>
+        <div>
+          <div class="review-name">Fernanda Oliveira</div>
+          <div class="review-location">📍 Birigui</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="reviews-cta-box fade-up">
+    <div style="font-size:2rem;margin-bottom:12px;" aria-hidden="true">⭐</div>
+    <h3>+3.000 Avaliações no Google</h3>
+    <p>A opinião das famílias é a nossa maior conquista! Veja todas as avaliações no Google e deixe a sua também.</p>
+    <a href="https://g.page/r/diversaocomamaggie/review" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;background:var(--orange);color:white;padding:12px 28px;border-radius:50px;font-weight:800;text-decoration:none;transition:background 0.2s,transform 0.2s;" onmouseover="this.style.background='#E85200'" onmouseout="this.style.background='var(--orange)'">
+      📝 Ver Avaliações no Google
+    </a>
+  </div>
+</section>
+
+<!-- ══════════════════════════════ MISSÃO ══════════════════════════════ -->
+<section id="missao" aria-labelledby="missao-title">
+  <div class="missao-inner fade-up">
+    <div class="missao-icon" aria-hidden="true">💛</div>
+    <h2 id="missao-title">Nossa Missão</h2>
+    <p>"Levar diversão, aprendizado e momentos inesquecíveis para crianças e famílias, oferecendo brinquedos de qualidade, educativos e acessíveis para todas as idades."</p>
+    <a href="https://wa.me/5518991337906?text=Olá!%20Quero%20conhecer%20mais%20sobre%20a%20Diversão%20com%20a%20Maggie!" target="_blank" rel="noopener" class="btn-primary" style="background:var(--orange);color:white;">
+      🧸 Conheça nossa história
+    </a>
+  </div>
+</section>
+
+<!-- ══════════════════════════════ REGIÃO ══════════════════════════════ -->
+<section id="regiao" aria-labelledby="regiao-title" style="background:var(--cream);padding:100px 5%;">
+  <div class="section-header fade-up">
+    <div class="section-label">Onde estamos</div>
+    <h2 class="section-title" id="regiao-title">Nossa <span>Região</span></h2>
+    <p class="section-desc">Atendemos você em Guararapes e em toda a região com entrega e carinho!</p>
+  </div>
+
+  <div class="regiao-layout">
+    <div class="regiao-map fade-up">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3718.8134792278547!2d-50.6438!3d-21.0121!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDAwJzQzLjYiUyA1MMKwMzgnMzQuNCJX!5e0!3m2!1spt-BR!2sbr!4v1620000000000!5m2!1spt-BR!2sbr"
+        allowfullscreen
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Localização da Diversão com a Maggie em Guararapes - SP"
+        aria-label="Mapa mostrando a localização da loja em Guararapes">
+      </iframe>
+    </div>
+
+    <div class="regiao-info fade-up">
+      <h2 id="regiao-title">Cidades <span>Atendidas</span></h2>
+      <p>Seja na loja física ou com entrega, estamos prontos para levar diversão até você! Conheça as cidades da nossa região de atendimento:</p>
+      <div class="cities-list" role="list">
+        <div class="city-item main" role="listitem"><span class="city-pin" aria-hidden="true">📍</span>Guararapes <small>(Sede)</small></div>
+        <div class="city-item" role="listitem"><span class="city-pin" aria-hidden="true">📍</span>Araçatuba</div>
+        <div class="city-item" role="listitem"><span class="city-pin" aria-hidden="true">📍</span>Birigui</div>
+        <div class="city-item" role="listitem"><span class="city-pin" aria-hidden="true">📍</span>Andradina</div>
+        <div class="city-item" role="listitem"><span class="city-pin" aria-hidden="true">📍</span>Valparaíso</div>
+        <div class="city-item" role="listitem"><span class="city-pin" aria-hidden="true">📍</span>Rubiácea</div>
+        <div class="city-item" role="listitem"><span class="city-pin" aria-hidden="true">📍</span>Glícério</div>
+        <div class="city-item" role="listitem"><span class="city-pin" aria-hidden="true">📍</span>Gabriel Monteiro</div>
+        <div class="city-item" role="listitem"><span class="city-pin" aria-hidden="true">📍</span>Bento de Abreu</div>
+      </div>
+      <div style="margin-top:24px;">
+        <a href="https://wa.me/5518991337906?text=Olá!%20Quero%20saber%20sobre%20entrega%20na%20minha%20cidade!" target="_blank" rel="noopener" class="btn-primary" style="background:var(--orange);color:white;">
+          🚚 Consultar entrega na minha cidade
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Wave -->
+<div class="wave-sep" aria-hidden="true">
+  <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0,30 C480,0 960,60 1440,30 L1440,60 L0,60Z" fill="url(#igGrad)"/>
+    <defs>
+      <linearGradient id="igGrad" x1="0" x2="1" y1="0" y2="0">
+        <stop offset="0%" stop-color="#833AB4"/>
+        <stop offset="50%" stop-color="#C13584"/>
+        <stop offset="100%" stop-color="#FD1D1D"/>
+      </linearGradient>
+    </defs>
+  </svg>
+</div>
+
+<!-- ══════════════════════════════ INSTAGRAM ══════════════════════════════ -->
+<section id="instagram" aria-labelledby="ig-title">
+  <div class="section-header fade-up">
+    <div class="section-label">@Maggie_brinquedos2026</div>
+    <h2 class="section-title" id="ig-title">Siga nosso <span>Instagram</span></h2>
+    <p class="section-desc">Fique por dentro das novidades, promoções e momentos especiais da Maggie!</p>
+  </div>
+
+  <div class="instagram-grid fade-up" role="list">
+    <div class="insta-post" role="listitem" aria-label="Post de brinquedos educativos">🧩<span>Educativos ✨</span></div>
+    <div class="insta-post" role="listitem" aria-label="Post de pelúcias">🧸<span>Pelúcias 💛</span></div>
+    <div class="insta-post" role="listitem" aria-label="Post de promoções">🎁<span>Promoções 🔥</span></div>
+    <div class="insta-post" role="listitem" aria-label="Post de carrinhos">🚗<span>Carrinhos 🏁</span></div>
+    <div class="insta-post" role="listitem" aria-label="Post de bonecas">🪆<span>Bonecas 💖</span></div>
+    <div class="insta-post" role="listitem" aria-label="Post de jogos">🎲<span>Jogos 👨‍👩‍👧</span></div>
+  </div>
+
+  <div class="instagram-cta fade-up">
+    <a href="https://www.instagram.com/Maggie_brinquedos2026" target="_blank" rel="noopener" class="btn-instagram" aria-label="Seguir Diversão com a Maggie no Instagram">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="2" y="2" width="20" height="20" rx="5" stroke="#C13584" stroke-width="2" fill="none"/>
+        <circle cx="12" cy="12" r="4" stroke="#C13584" stroke-width="2" fill="none"/>
+        <circle cx="17.5" cy="6.5" r="1.5" fill="#C13584"/>
+      </svg>
+      @Maggie_brinquedos2026
+    </a>
+  </div>
+</section>
+
+<!-- Wave -->
+<div class="wave-sep" aria-hidden="true">
+  <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0,40 C480,60 960,0 1440,30 L1440,60 L0,60Z" fill="white"/>
+  </svg>
+</div>
+
+<!-- ══════════════════════════════ CONTATO ══════════════════════════════ -->
+<section id="contato" aria-labelledby="contato-title">
+  <div class="section-header fade-up">
+    <div class="section-label">Fale Conosco</div>
+    <h2 class="section-title" id="contato-title">Entre em <span>Contato</span></h2>
+    <p class="section-desc">Tire dúvidas, peça indicação de brinquedos ou venha nos visitar!</p>
+  </div>
+
+  <div class="contato-layout">
+    <div class="contato-info fade-up">
+      <h2>Estamos <span>aqui</span> para você!</h2>
+
+      <div class="contato-item">
+        <div class="contato-icon" aria-hidden="true">📍</div>
+        <div class="contato-item-text">
+          <strong>Endereço</strong>
+          <span>Rua José Dalla Pria, 177<br>Guararapes – SP</span>
+        </div>
+      </div>
+
+      <div class="contato-item">
+        <div class="contato-icon" aria-hidden="true">💬</div>
+        <div class="contato-item-text">
+          <strong>WhatsApp</strong>
+          <a href="https://wa.me/5518991337906?text=Olá!%20Vim%20pelo%20site!" target="_blank" rel="noopener">(18) 99133-7906</a>
+        </div>
+      </div>
+
+      <div class="contato-item">
+        <div class="contato-icon" aria-hidden="true">📸</div>
+        <div class="contato-item-text">
+          <strong>Instagram</strong>
+          <a href="https://www.instagram.com/Maggie_brinquedos2026" target="_blank" rel="noopener">@Maggie_brinquedos2026</a>
+        </div>
+      </div>
+
+      <div class="contato-item">
+        <div class="contato-icon" aria-hidden="true">🕐</div>
+        <div class="contato-item-text">
+          <strong>Horário de Atendimento</strong>
+          <span>Segunda a Sábado<br>9h às 18h</span>
+        </div>
+      </div>
+
+      <div style="margin-top:24px;">
+        <a href="https://wa.me/5518991337906?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações!" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;background:#25D366;color:white;padding:14px 28px;border-radius:50px;font-weight:800;font-size:1rem;text-decoration:none;box-shadow:0 6px 20px rgba(37,211,102,0.35);transition:background 0.2s,transform 0.2s;" onmouseover="this.style.background='#128C7E';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='#25D366';this.style.transform='translateY(0)'">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Falar no WhatsApp Agora
+        </a>
+      </div>
+    </div>
+
+    <div class="contato-form fade-up">
+      <h3>Envie uma <span style="color:var(--orange);">Mensagem</span></h3>
+      <form id="contactForm" aria-label="Formulário de contato" onsubmit="handleForm(event)">
+        <div class="form-group">
+          <label class="form-label" for="nome">Seu Nome *</label>
+          <input type="text" id="nome" class="form-input" placeholder="Como podemos te chamar?" required aria-required="true" autocomplete="name"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="telefone">WhatsApp *</label>
+          <input type="tel" id="telefone" class="form-input" placeholder="(00) 00000-0000" required aria-required="true" autocomplete="tel"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="categoria">Interesse</label>
+          <select id="categoria" class="form-select" aria-label="Categoria de interesse">
+            <option value="">Selecione uma categoria...</option>
+            <option>Brinquedos para Bebês</option>
+            <option>Educativos</option>
+            <option>Bonecas</option>
+            <option>Carrinhos</option>
+            <option>Jogos de Tabuleiro</option>
+            <option>Quebra-cabeças</option>
+            <option>Pelúcias</option>
+            <option>Presente especial</option>
+            <option>Outros</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="mensagem">Mensagem</label>
+          <textarea id="mensagem" class="form-textarea" placeholder="Escreva sua dúvida, pedido ou mensagem aqui..." aria-label="Campo de mensagem"></textarea>
+        </div>
+        <button type="submit" class="btn-submit">💬 Enviar pelo WhatsApp</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Wave -->
+<div class="wave-sep" aria-hidden="true">
+  <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0,30 C360,60 1080,0 1440,40 L1440,60 L0,60Z" fill="#1A1A2E"/>
+  </svg>
+</div>
+
+<!-- ══════════════════════════════ FOOTER ══════════════════════════════ -->
+<footer role="contentinfo">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="footer-logo-text">🧸 Diversão com a Maggie</div>
+      <p class="footer-tagline">Brinquedos educativos, importados e acessíveis para crianças de 0 a 12 anos. Diversão é aqui, com a Maggie!</p>
+      <div class="footer-social">
+        <a href="https://wa.me/5518991337906" target="_blank" rel="noopener" class="social-btn" aria-label="WhatsApp da Maggie" title="WhatsApp">💬</a>
+        <a href="https://www.instagram.com/Maggie_brinquedos2026" target="_blank" rel="noopener" class="social-btn" aria-label="Instagram da Maggie" title="Instagram">📸</a>
+        <a href="https://maps.google.com/?q=Rua+José+Dalla+Pria+177+Guararapes+SP" target="_blank" rel="noopener" class="social-btn" aria-label="Localização no Maps" title="Google Maps">📍</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Categorias</h4>
+      <ul>
+        <li><a href="#categorias">👶 Bebês</a></li>
+        <li><a href="#categorias">🔢 Educativos</a></li>
+        <li><a href="#categorias">🪆 Bonecas</a></li>
+        <li><a href="#categorias">🚗 Carrinhos</a></li>
+        <li><a href="#categorias">🎲 Jogos</a></li>
+        <li><a href="#categorias">🧩 Quebra-cabeças</a></li>
+        <li><a href="#categorias">🧸 Pelúcias</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Links Úteis</h4>
+      <ul>
+        <li><a href="#sobre">Sobre Nós</a></li>
+        <li><a href="#diferenciais">Diferenciais</a></li>
+        <li><a href="#avaliacoes">Avaliações</a></li>
+        <li><a href="#regiao">Região Atendida</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contato</h4>
+      <ul>
+        <li><a href="https://wa.me/5518991337906" target="_blank" rel="noopener">💬 (18) 99133-7906</a></li>
+        <li><a href="https://www.instagram.com/Maggie_brinquedos2026" target="_blank" rel="noopener">📸 @Maggie_brinquedos2026</a></li>
+        <li><a href="https://maps.google.com/?q=Rua+José+Dalla+Pria+177+Guararapes+SP" target="_blank" rel="noopener">📍 R. José Dalla Pria, 177<br>&nbsp;&nbsp;&nbsp;&nbsp;Guararapes – SP</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Diversão com a Maggie. Todos os direitos reservados. | Guararapes – SP</p>
+    <p style="font-size:0.75rem;">SEO Local: Brinquedos Guararapes | Brinquedos Araçatuba | Brinquedos Birigui | Loja de Brinquedos SP</p>
+  </div>
+</footer>
+
+<!-- ══════════════════════════════ FLOATING WHATSAPP ══════════════════════════════ -->
+<a href="https://wa.me/5518991337906?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações!" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Conversar pelo WhatsApp com a Diversão com a Maggie">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+  <span class="wa-tooltip" aria-hidden="true">Falar no WhatsApp!</span>
+</a>
+
+<!-- ══════════════════════════════ SCRIPTS ══════════════════════════════ -->
+<script>
+  // ── Mobile menu toggle ──
+  function toggleMenu() {
+    const m = document.getElementById('mobileMenu');
+    m.classList.toggle('open');
+  }
+  document.addEventListener('click', function(e) {
+    const menu = document.getElementById('mobileMenu');
+    const nav = document.querySelector('nav');
+    if (menu.classList.contains('open') && !nav.contains(e.target) && !menu.contains(e.target)) {
+      menu.classList.remove('open');
+    }
+  });
+
+  // ── Scroll animations ──
+  const fadeEls = document.querySelectorAll('.fade-up');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => {
+          entry.target.classList.add('visible');
+        }, i * 80);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  fadeEls.forEach(el => observer.observe(el));
+
+  // ── WhatsApp form handler ──
+  function handleForm(e) {
+    e.preventDefault();
+    const nome = document.getElementById('nome').value.trim();
+    const telefone = document.getElementById('telefone').value.trim();
+    const categoria = document.getElementById('categoria').value;
+    const mensagem = document.getElementById('mensagem').value.trim();
+    if (!nome || !telefone) {
+      alert('Por favor, preencha seu nome e WhatsApp!');
+      return;
+    }
+    let msg = `Olá! Meu nome é *${nome}*%0A📞 WhatsApp: *${telefone}*`;
+    if (categoria) msg += `%0A🧸 Interesse: *${categoria}*`;
+    if (mensagem) msg += `%0A💬 Mensagem: ${encodeURIComponent(mensagem)}`;
+    msg += `%0A%0AVim pelo site *Diversão com a Maggie*! 😊`;
+    window.open(`https://wa.me/5518991337906?text=${msg}`, '_blank');
+  }
+
+  // ── Active nav highlight on scroll ──
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => {
+      if (window.scrollY >= s.offsetTop - 100) current = s.id;
+    });
+    navLinks.forEach(a => {
+      a.style.color = a.getAttribute('href') === `#${current}` ? 'var(--orange)' : '';
+    });
+  }, { passive: true });
+</script>
+
+</body>
+</html>
